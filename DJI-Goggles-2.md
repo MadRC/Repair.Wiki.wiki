@@ -1,5 +1,14 @@
-DJI Goggles 2
+# DJI Goggles 2
 
+The DJI Goggles 2 are the latest FPV goggles from DJI. 
+As of today the Goggles 2 are compatible with the following 
+
+* DJI Avata
+* DJI O3 FPV System 
+* DJI Digital FPV Air Unit & Vista (In Testing)
+
+## Teardown
+**Mads Tech Teardown Video https://youtu.be/2Rp-xUb3BR8**
 
 | DJI Goggles 2 | PCB Images |
 | ------------- | ------------- |
