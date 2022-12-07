@@ -1,5 +1,13 @@
 # Avatar HD Goggles 
 
+The Avatar HD Goggles are a new digital FPV goggle made by Walksnail part of CaddX FPV.
+
+These Goggles have been made in partnership with Fat Shark and are sold under both the Fat Shark and Walksnail brand.
+
+They are both compatible with the Walksnail Avatar HD VTX and offer same/similar functionally.
+
+Note: Walksnail Avatar HD fpv goggles are also sold as Fat Shark Dominator HD FSV1125
+
 **Mads Tech Teardown Video https://youtu.be/ivGdai8Y31E**
 
 ## PCB Images 
