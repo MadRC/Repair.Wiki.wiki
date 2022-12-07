@@ -1,4 +1,4 @@
-DJI O3 Digital FPV System
+# DJI O3 Digital FPV System
 
 Essentially O3 is the DJI Digital FPV system with an additional processor.  The main RF chipset and SOC is the same as the Digital FPV system but DJI added in the E3T chipset.   
 
@@ -7,6 +7,10 @@ Basically all Ocusync 2 devices like the DJI Digital FPV system and the DJI Mavi
 In O3 DJI use the same P1 chipset but added the far more powerful E1T processor that handles the “heavy lifting” as such, it does the main RTOS, video encoding and processing then the P1acts as an rf modem. As a result of this they DJI have been able to improve overall Ocusync performance, image quality and add H265 encoding when used with the Goggles 2.
 
 However the very basics are O3 is based on the current DJI Digital FPV with the extra processing.
+
+**Mads Tech O3 Teardown video https://youtu.be/z4tQZmevEtw**
+
+## PCB Images
 
 | DJI O3 IO PCB | DJI O3 RF PCB |
 | ------------- | ------------- |
