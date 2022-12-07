@@ -8,6 +8,8 @@ In O3 DJI use the same P1 chipset but added the far more powerful E1T processor 
 
 However the very basics are O3 is based on the current DJI Digital FPV with the extra processing.
 
+## Teardown 
+
 **Mads Tech O3 Teardown video https://youtu.be/z4tQZmevEtw**
 
 ## PCB Images
