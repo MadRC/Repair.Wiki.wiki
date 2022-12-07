@@ -8,6 +8,8 @@ They are both compatible with the Walksnail Avatar HD VTX and offer same/similar
 
 Note: Walksnail Avatar HD fpv goggles are also sold as Fat Shark Dominator HD FSV1125
 
+## Teardown
+
 **Mads Tech Teardown Video https://youtu.be/ivGdai8Y31E**
 
 ## PCB Images 
