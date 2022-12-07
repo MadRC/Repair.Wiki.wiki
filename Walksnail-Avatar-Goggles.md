@@ -1,6 +1,6 @@
 # Avatar HD Goggles 
 
-Mads Tech Teardown Video https://youtu.be/ivGdai8Y31E
+**Mads Tech Teardown Video https://youtu.be/ivGdai8Y31E**
 
 ## PCB Images 
 | Avatar PCB Top | Avatar PCB Bottom |
