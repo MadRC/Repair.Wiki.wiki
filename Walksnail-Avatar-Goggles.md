@@ -2,7 +2,7 @@
 
 Mads Tech Teardown Video https://youtu.be/ivGdai8Y31E
 
-## Images 
+## PCB Images 
 | Avatar PCB Top | Avatar PCB Bottom |
 | ------------- | ------------- |
 | ![Avatar PCB Front 0](https://user-images.githubusercontent.com/54420764/206320453-44953e46-594e-49ec-8083-42b8ea44b129.jpg)  | ![Avatar PCB Back 0](https://user-images.githubusercontent.com/54420764/206320447-a3025a4f-2358-4af5-ba9b-a75b218a55a5.jpg)  |
