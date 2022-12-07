@@ -1,5 +1,7 @@
 Welcome to the Mads Tech Electronics, Drone and FPV Repair.Wiki wiki!
 
+You can find my Youtube channel at [Mads Tech ](www.youtube.com/madrc)
+
 Here I will be uploading images and repair info
 
 
