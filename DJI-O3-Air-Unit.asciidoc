@@ -1,0 +1,18 @@
+Essentially O3 is the FPV system with an additional processor.  The main RF chipset and SOC is the same but DJI added in the E3T.   Basically all Ocusync 2 devices like the FPV system and the Mavic 2 all run the wireless link from the P1 chipset. It’s handling both the Linux OS for video processing and encoding as well as the deeper LTE based RF Modems all in one, it’s a custom Asic.  However in O3 DJI use the same P1 chipset but added the far more powerful E1T media processor that handles the “heavy lifting”  as such it now does the main OS and video encoding and processing, then the P1 then just becomes the RF modem. As a result of this they have been able to add H265 ans just improve everything overall.  However the very basics are O3 is just current FPV with the extra processing.   
+
+
+
+
+***
+
+
+
+![1 DJI O3 VTX IO PCB Bottom](https://user-images.githubusercontent.com/54420764/206309076-0243fac1-2c18-4f27-98d5-88d2eca03d36.jpg)
+![2 DJI O3 VTX IO PCB Bottom Can Removed](https://user-images.githubusercontent.com/54420764/206309077-956909b8-9212-46f0-bbb2-795ea1347a80.jpg)
+![3 DJI O3 VTX IO PCB Top](https://user-images.githubusercontent.com/54420764/206309079-79182c11-d505-4fc2-ad63-b083aa905de5.jpg)
+![4 DJI O3 VTX IO PCB Top Can Removed](https://user-images.githubusercontent.com/54420764/206309083-e5e305aa-6ceb-4df1-9284-7217d906a740.jpg)
+![5 DJI O3 VTX RF PCB Bottom](https://user-images.githubusercontent.com/54420764/206309089-6303e542-f56e-4292-b01d-9b46812e85de.jpg)
+![6 DJI O3 VTX RF PCB Bottom Can Removed](https://user-images.githubusercontent.com/54420764/206309094-4b26f355-f2e9-419a-8184-98ca72cd3689.jpg)
+![7 DJI O3 VTX RF PCB Top](https://user-images.githubusercontent.com/54420764/206309100-4734df19-6a1b-4ccd-91d0-818a712ef7ba.jpg)
+![8 DJI O3 VTX RF PCB Top Can Removed](https://user-images.githubusercontent.com/54420764/206309102-8397cac9-b5d1-4771-bf2a-9679fcf96853.jpg)
+![DJI O3 Camera](https://user-images.githubusercontent.com/54420764/206309106-a734722e-45eb-4209-9cee-62a346c700dd.jpg)
