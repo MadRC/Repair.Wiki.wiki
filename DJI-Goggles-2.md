@@ -10,6 +10,8 @@ As of today the Goggles 2 are compatible with the following
 ## Teardown
 **Mads Tech Teardown Video https://youtu.be/2Rp-xUb3BR8**
 
+## Internal Images
+
 | DJI Goggles 2 | PCB Images |
 | ------------- | ------------- |
 | ![2880px-DJI_Goggles_2_board_side_b](https://user-images.githubusercontent.com/54420764/206315089-b37d8428-beb4-4801-ba40-89c5f0a112a1.jpg) | ![2880px-DJI_Goggles_2_board_side_a](https://user-images.githubusercontent.com/54420764/206315077-eae7a545-f578-40a0-9d05-428a45a298c0.jpg) |
