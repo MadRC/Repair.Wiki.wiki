@@ -4,7 +4,7 @@ You can find my Youtube channel at www.youtube.com/madrc
 
 Here I will be uploading images and repair info
 
-To support what we do please
+**To support what we do please**
 
 * Patreon https://www.patreon.com/MadRC
 * Buy Me A Coffee https://www.buymeacoffee.com/Madstech
