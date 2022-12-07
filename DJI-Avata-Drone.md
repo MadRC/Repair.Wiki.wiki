@@ -1,7 +1,12 @@
-DJI Avata 
+# DJI Avata 
 
 The DJI Avata is a Cine Whoop style drone based on DJI O3 Technology. 
 The Avata shares virtually identical O3 and recording features as the O3 Digital FPV system. 
+
+## Teardown
+Mads Tech DJI Avata Teardown https://youtu.be/3g0nJQeuIU0
+
+## PCB Images 
 
 | Avata RF PCB  | Avata IO PCB  |
 | ------------- | ------------- |
