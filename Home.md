@@ -15,6 +15,7 @@ You can find my Youtube channel at www.youtube.com/madrc
 
 
 ## Walksnail/Caddx 
+* [Avatar HD Goggles](https://github.com/MadRC/Repair.Wiki/wiki/Walksnail-Avatar-Goggles)
 
 ## HDZero 
 
