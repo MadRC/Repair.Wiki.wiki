@@ -1,4 +1,12 @@
-Essentially O3 is the FPV system with an additional processor.  The main RF chipset and SOC is the same but DJI added in the E3T.   Basically all Ocusync 2 devices like the FPV system and the Mavic 2 all run the wireless link from the P1 chipset. It’s handling both the Linux OS for video processing and encoding as well as the deeper LTE based RF Modems all in one, it’s a custom Asic.  However in O3 DJI use the same P1 chipset but added the far more powerful E1T media processor that handles the “heavy lifting”  as such it now does the main OS and video encoding and processing, then the P1 then just becomes the RF modem. As a result of this they have been able to add H265 ans just improve everything overall.  However the very basics are O3 is just current FPV with the extra processing.   
+DJI O3 Digital FPV System
+
+Essentially O3 is the DJI Digital FPV system with an additional processor.  The main RF chipset and SOC is the same as the Digital FPV system but DJI added in the E3T chipset.   
+
+Basically all Ocusync 2 devices like the DJI Digital FPV system and the DJI Mavic ect all run the wireless link from the P1 chipset, It handles both the Linux RTOS for video processing and encoding as well as the deeper LTE based RF Modems all in one, it’s a custom Asic wit unknown manufactures but is based on Leadcore and Artosyn. 
+
+In O3 DJI use the same P1 chipset but added the far more powerful E1T processor that handles the “heavy lifting” as such, it does the main RTOS, video encoding and processing then the P1acts as an rf modem. As a result of this they DJI have been able to improve overall Ocusync performance, image quality and add H265 encoding when used with the Goggles 2.
+
+However the very basics are O3 is based on the current DJI Digital FPV with the extra processing.
 
 
 ![1 DJI O3 VTX IO PCB Bottom](https://user-images.githubusercontent.com/54420764/206310483-553b939a-f50d-4b6e-8b3d-06edf1c68a80.jpg)
