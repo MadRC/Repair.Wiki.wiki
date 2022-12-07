@@ -1,4 +1,6 @@
-Welcome to the Mads Tech Repair.Wiki wiki!
+Welcome to the Mads Tech Electronics, Drone and FPV Repair.Wiki wiki!
+
+Here I will be uploading images and repair info
 
 
 
